@@ -1,0 +1,181 @@
+body 
+{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+    transition: background-color 0.5s;
+}
+
+body.night 
+{
+    background-color: #000000;
+    color: #fff;
+}
+
+body.galaxy 
+{
+    background: linear-gradient(45deg, #8a2be2, #ff69b4, #00bfff);
+    color: #fff;
+}
+
+h1 
+{
+    color: #333;
+}
+
+#game-info 
+{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+#grid 
+{
+    display: grid;
+    grid-template-columns: repeat(9, 50px);
+    grid-template-rows: repeat(9, 50px);
+    gap: 0;
+    margin: 0 auto;
+    border: 3px solid #333;
+    width: fit-content;
+}
+
+.cell 
+{
+    width: 50px;
+    height: 50px;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    cursor: pointer;
+    background-color: white;
+}
+
+.cell.fixed 
+{
+    font-weight: bold;
+    color: #000;
+}
+
+.cell.selected 
+{
+    background-color: #cce7ff;
+}
+
+.cell.error 
+{
+    background-color: #ffcccc;
+}
+
+body.night .cell 
+{
+    background-color: #555;
+    border-color: #666;
+}
+
+body.night .cell.dark-block 
+{
+    background-color: #444;
+}
+
+body.night .cell.selected 
+{
+    background-color: #6699cc;
+}
+
+body.night .cell.error 
+{
+    background-color: #cc6666;
+}
+
+body.night h1 
+{
+    color: #fff;
+}
+
+body.night #grid 
+{
+    border-color: #666;
+}
+
+body.galaxy .cell 
+{
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+body.galaxy .cell.dark-block 
+{
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+body.galaxy .cell.selected 
+{
+    background-color: rgba(204, 231, 255, 0.5);
+}
+
+body.galaxy .cell.error 
+{
+    background-color: rgba(255, 204, 204, 0.5);
+}
+
+body.galaxy h1 
+{
+    color: #fff;
+}
+
+body.galaxy #grid 
+{
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+#controls 
+{
+    margin: 20px 0;
+}
+
+button 
+{
+    margin: 0 5px;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:nth-child(5) 
+{
+    background-color: #4CAF50;
+    color: white;
+}
+
+#message 
+{
+    margin-top: 20px;
+    font-size: 18px;
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+#message.show 
+{
+    opacity: 1;
+}
+
+.message.info 
+{
+    color: blue;
+}
+
+.message.success 
+{
+    color: green;
+}
+
+.message.error 
+{
+    color: red;
+}

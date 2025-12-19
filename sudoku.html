@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Sudoku</h1>
+    <div id="game-info">
+        <div>Difficulty: <span id="difficulty"></span></div>
+        <div>Time: <span id="timer">0:00</span></div>
+        <div>Errors: <span id="errors">0</span></div>
+        <div>
+            Theme:
+            <select id="theme-select" onchange="changeTheme()">
+                <option value="">White</option>
+                <option value="night">Night</option>
+                <option value="galaxy">Galaxy</option>
+            </select>
+        </div>
+    </div>
+    <div id="grid"></div>
+    <div id="controls">
+        <button onclick="newGame('easy')">Easy</button>
+        <button onclick="newGame('medium')">Medium</button>
+        <button onclick="newGame('hard')">Hard</button>
+        <button onclick="newGame('expert')">Expert</button>
+        <button onclick="solvePuzzle()">Solve</button>
+    </div>
+    <div id="message" class="message"></div>
+    <script src="sudoku.js"></script>
+</body>
+</html>
